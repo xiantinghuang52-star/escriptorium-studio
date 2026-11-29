@@ -11,18 +11,19 @@ page-node AI translation.
 
 ## Latest release / 最新版本
 
-- [GitHub Release 1.9](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/tag/v1.9)
-- [Windows EXE 1.9](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.9/eScriptorium-Studio-Setup-EN-ZH-v1.9.exe)
-- [Complete package 1.9](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.9/eScriptorium-Studio-Bilingual-Windows-v1.9.zip)
-- [Source and documentation 1.9](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.9/eScriptorium-Studio-Source-and-Docs-v1.9.zip)
-- [Release notes 1.9](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.9/RELEASE-NOTES-v1.9-EN-ZH.md)
-- [Optional OCR component notices](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.9/OCR-COMPONENTS-NOTICE-EN-ZH.md)
-- [Bilingual README](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.9/README-EN-ZH.md)
-- [Word sample](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.9/eScriptorium-Studio-Word-Sample-v1.9.docx)
+- [GitHub Release 1.10](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/tag/v1.10)
+- [Windows EXE 1.10](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.10/eScriptorium-Studio-Setup-EN-ZH-v1.10.exe)
+- [Complete package 1.10](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.10/eScriptorium-Studio-Bilingual-Windows-v1.10.zip)
+- [Source and documentation 1.10](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.10/eScriptorium-Studio-Source-and-Docs-v1.10.zip)
+- [Release notes 1.10](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.10/RELEASE-NOTES-v1.10-EN-ZH.md)
+- [Optional OCR component notices](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.10/OCR-COMPONENTS-NOTICE-EN-ZH.md)
+- [Bilingual README](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.10/README-EN-ZH.md)
+- [Word sample](https://github.com/xiantinghuang52-star/escriptorium-studio/releases/download/v1.10/eScriptorium-Studio-Word-Sample-v1.9.docx)
 
 ## Highlights
 
 - Install/start Docker Desktop and eScriptorium on `http://localhost:8080/`.
+- Automatically repair WSL, Docker service/engine, WebView2 Runtime and Compose.
 - Use an embedded WebView2 mirror of the local eScriptorium page.
 - Select an eScriptorium Recognition/HTR model and upload Kraken `.mlmodel` files.
 - Submit text-line segmentation and HTR for the document open in the mirror.
@@ -39,6 +40,7 @@ page-node AI translation.
 ## 主要功能
 
 - 安装 Docker Desktop，并在 `http://localhost:8080/` 部署 eScriptorium。
+- 自动修复 WSL、Docker 服务/引擎、WebView2 Runtime 和 Compose。
 - 使用 WebView2 内嵌本地 eScriptorium 页面。
 - 选择 eScriptorium Recognition/HTR 模型，并上传 Kraken `.mlmodel`。
 - 对镜像中当前打开的文档提交文本行检测和 HTR。

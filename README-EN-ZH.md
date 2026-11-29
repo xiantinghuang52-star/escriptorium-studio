@@ -1,12 +1,28 @@
 # eScriptorium Studio · EN / 中文
 
-`eScriptorium-Studio-Setup-EN-ZH-v1.9.exe` is a portable Windows installer and
+`eScriptorium-Studio-Setup-EN-ZH-v1.10.exe` is a portable Windows installer and
 coordinate-aware manuscript workbench for eScriptorium.
 
-`eScriptorium-Studio-Setup-EN-ZH-v1.9.exe` 是一个便携式 Windows 安装器与
+`eScriptorium-Studio-Setup-EN-ZH-v1.10.exe` 是一个便携式 Windows 安装器与
 坐标感知手稿工作台，用于部署和使用 eScriptorium。
 
-## Version 1.9
+## Version 1.10
+
+- Added automatic WSL/Docker repair, service startup, Linux-engine switching and
+  Compose retries.
+- Added automatic WebView2 Runtime installation and GPU compatibility mode for
+  more reliable text display.
+- Added DPI-aware table scaling and broader Unicode font fallback.
+- Added automatic installation resume after a WSL-required Windows restart.
+
+## 1.10 版本
+
+- 新增 WSL/Docker 自动修复、服务启动、Linux 引擎切换与 Compose 重试。
+- 新增 WebView2 Runtime 自动安装和 GPU 兼容模式，提高文字页面显示可靠性。
+- 新增 DPI 感知表格缩放及更完整的 Unicode 字体回退。
+- WSL 要求重启时，会在登录后自动继续安装。
+
+### Version 1.9 history
 
 - Added a one-click **Export Word** action that creates a native `.docx`.
 - Every line keeps three separate texts: original transcription, cleansed
@@ -28,7 +44,7 @@ coordinate-aware manuscript workbench for eScriptorium.
   follow-up corpus analysis and OCR/HTR processing.
 - Includes a ready-to-inspect Word sample in `samples/`.
 
-## 1.9 版本
+### 1.9 版本记录
 
 - 新增一键 **导出 Word**，直接生成原生 `.docx`。
 - 每一行分别保留原文、清洗文和对照译文三种文字。
@@ -269,12 +285,13 @@ Docker Desktop 有独立的订阅条款。程序在下载和安装 Docker 前会
 
 ## First run
 
-1. Start `eScriptorium-Studio-Setup-EN-ZH-v1.9.exe`.
+1. Start `eScriptorium-Studio-Setup-EN-ZH-v1.10.exe`.
 2. Choose **Install & run / 安装与运行**.
 3. Review and check the Docker terms box.
 4. Choose **Install & start / 安装并启动** and approve the Windows UAC prompt.
 5. If Windows installs WSL and asks for a restart, restart Windows and run the
-   installer again. The app resumes from the current machine state.
+   restart Windows and sign in. The app registers a one-time resume task and
+   continues installation automatically.
 6. Wait for Docker image download and the `localhost:8080/health` check.
 7. The browser opens eScriptorium. Use the administrator credentials shown in
    **Settings / 设置**.
@@ -284,12 +301,12 @@ Docker Desktop 有独立的订阅条款。程序在下载和安装 Docker 前会
 
 ## 首次使用
 
-1. 启动 `eScriptorium-Studio-Setup-EN-ZH-v1.9.exe`。
+1. 启动 `eScriptorium-Studio-Setup-EN-ZH-v1.10.exe`。
 2. 进入“安装与运行”。
 3. 阅读并勾选 Docker 条款。
 4. 点击“安装并启动”，在 Windows UAC 提示中批准。
-5. 如果 Windows 安装 WSL 后要求重启，请重启后再次运行安装器；程序会从当前
-   机器状态继续，不会重复已完成步骤。
+5. 如果 Windows 安装 WSL 后要求重启，请重启并登录；程序会使用一次性续装任务
+   自动继续，不会重复已完成步骤。
 6. 等待 Docker 镜像下载完成及 `localhost:8080/health` 检查通过。
 7. 浏览器会打开 eScriptorium。管理员账号和密码可在“设置”中查看。
 8. 新建文档并上传手稿图像或 PDF，执行区域检测与 HTR，然后导出 ALTO XML 或
